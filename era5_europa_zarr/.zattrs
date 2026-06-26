@@ -1,0 +1,13 @@
+{
+  "title": "ERA5-Land Europa Klimanormwerte 1991-2020",
+  "source": "Copernicus Climate Data Store, ERA5-Land monthly means",
+  "period": "1991-2020",
+  "resolution_deg": 0.1,
+  "area": "Europa (72N, -25W, 34S, 45E)",
+  "created_by": "prepare_era5_zarr.py",
+  "variables": {
+    "t2m": "2m Temperatur [\u00b0C], Monatsmittel",
+    "tp": "Niederschlag [mm/Monat], Monatssumme",
+    "ssrd": "Sonnenstrahlung relativ [%], 0=kein, 100=Maximum im Datensatz"
+  }
+}
